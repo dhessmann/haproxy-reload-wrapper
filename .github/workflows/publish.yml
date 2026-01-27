@@ -38,7 +38,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/snorwin/haproxy:${{ matrix.tag }}
+          tags: ghcr.io/dhessmann/haproxy:${{ matrix.tag }}
           platforms: linux/amd64
           build-args: |
             VERSION=${{ github.event.release.tag_name }}
