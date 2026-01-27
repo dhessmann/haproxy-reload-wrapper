@@ -9,9 +9,9 @@ import (
 	"syscall"
 
 	"github.com/fsnotify/fsnotify"
-	"github.com/snorwin/haproxy-reload-wrapper/pkg/exec"
-	"github.com/snorwin/haproxy-reload-wrapper/pkg/log"
-	"github.com/snorwin/haproxy-reload-wrapper/pkg/utils"
+	"github.com/dhessmann/haproxy-reload-wrapper/pkg/exec"
+	"github.com/dhessmann/haproxy-reload-wrapper/pkg/log"
+	"github.com/dhessmann/haproxy-reload-wrapper/pkg/utils"
 )
 
 var (

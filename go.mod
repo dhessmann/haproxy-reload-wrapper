@@ -1,4 +1,4 @@
-module github.com/snorwin/haproxy-reload-wrapper
+module github.com/dhessmann/haproxy-reload-wrapper
 
 go 1.25.5
 

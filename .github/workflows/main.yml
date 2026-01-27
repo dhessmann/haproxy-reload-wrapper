@@ -34,7 +34,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/snorwin/haproxy:latest
+          tags: ghcr.io/dhessmann/haproxy:latest
           platforms: linux/amd64
           build-args: |
             VERSION=main
