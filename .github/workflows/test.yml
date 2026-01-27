@@ -36,7 +36,7 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/snorwin/haproxy:${{ github.sha }}
+          tags: ghcr.io/dhessmann/haproxy:${{ github.sha }}
           platforms: linux/amd64
           build-args: |
             VERSION=test
@@ -52,7 +52,7 @@ jobs:
       - name: Install Helm chart for testing
         run: |
           kubectl cluster-info
-          helm install test test/helm/ --set image=ghcr.io/snorwin/haproxy:${{ github.sha }}
+          helm install test test/helm/ --set image=ghcr.io/dhessmann/haproxy:${{ github.sha }}
       - name: Verify that client can connect to server using HAProxy
         run: |
           kubectl apply -f test/pod01.yaml
